@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Horloge météo">
+  <rect width="512" height="512" rx="96" fill="#050507"/>
+  <path d="M92 160h328a36 36 0 0 1 36 36v120a36 36 0 0 1-36 36H92a36 36 0 0 1-36-36V196a36 36 0 0 1 36-36Z" fill="#111116"/>
+  <path d="M80 256h352" stroke="#34343a" stroke-width="10"/>
+  <text x="112" y="314" fill="#f1eee8" font-family="Impact,Arial Black,Arial,sans-serif" font-size="162" font-weight="900">12</text>
+  <text x="244" y="300" fill="#f1eee8" font-family="Impact,Arial Black,Arial,sans-serif" font-size="128" font-weight="900">:</text>
+  <text x="304" y="314" fill="#f1eee8" font-family="Impact,Arial Black,Arial,sans-serif" font-size="162" font-weight="900">30</text>
+  <circle cx="392" cy="116" r="34" fill="#f1eee8"/>
+  <path d="M340 124h88a34 34 0 0 1 0 68h-88a34 34 0 1 1 0-68Z" fill="#d8d5cf"/>
+</svg>

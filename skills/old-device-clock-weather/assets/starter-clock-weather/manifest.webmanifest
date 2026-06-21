@@ -1,0 +1,35 @@
+{
+  "name": "Horloge météo",
+  "short_name": "Horloge",
+  "description": "Horloge météo légère pour transformer un ancien téléphone, iPad ou tablette en écran toujours allumé.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#07090c",
+  "theme_color": "#07090c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "maskable-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "preview.svg",
+      "sizes": "844x390",
+      "type": "image/svg+xml",
+      "form_factor": "wide",
+      "label": "Horloge météo en mode paysage"
+    }
+  ]
+}

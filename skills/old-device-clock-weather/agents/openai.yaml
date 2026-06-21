@@ -1,0 +1,3 @@
+interface:
+  display_name: "Horloge météo PWA"
+  short_description: "Crée une mini app d'horloge météo pour vieux appareils"

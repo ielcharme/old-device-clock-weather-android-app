@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Horloge météo">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="application-name" content="Horloge météo">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#07090c">
+  <title>Horloge météo</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app" class="app">
+    <section class="top-strip">
+      <div>
+        <div id="date" class="date">Chargement de la date</div>
+        <div id="status" class="status">Localisation en cours</div>
+      </div>
+      <div class="weather-pill">
+        <span id="condition" class="condition">Localisation</span>
+        <span id="temperature" class="temperature">--</span>
+        <button id="refreshButton" class="refresh-button" type="button" aria-label="Actualiser la météo">MAJ</button>
+      </div>
+    </section>
+
+    <section id="clockStage" class="clock-stage" aria-live="polite">
+      <div id="period" class="period">--</div>
+      <div class="time-row">
+        <div id="hourTensCard" class="digit-card hour-tens-card is-empty">
+          <div class="card-half card-top"></div>
+          <div class="card-half card-bottom"></div>
+          <div id="hourTens" class="digit-value"></div>
+        </div>
+        <div id="hourOnesCard" class="digit-card">
+          <div class="card-half card-top"></div>
+          <div class="card-half card-bottom"></div>
+          <div id="hourOnes" class="digit-value">-</div>
+        </div>
+        <div class="colon" aria-hidden="true">:</div>
+        <div id="minuteTensCard" class="digit-card">
+          <div class="card-half card-top"></div>
+          <div class="card-half card-bottom"></div>
+          <div id="minuteTens" class="digit-value">-</div>
+        </div>
+        <div id="minuteOnesCard" class="digit-card">
+          <div class="card-half card-top"></div>
+          <div class="card-half card-bottom"></div>
+          <div id="minuteOnes" class="digit-value">-</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bottom-strip">
+      <div class="weather-meta">
+        <span id="feelsLike">Ressenti --</span>
+        <span id="humidity">Humidité --</span>
+        <span id="wind">Vent --</span>
+      </div>
+      <div id="forecast" class="forecast"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
